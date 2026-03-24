@@ -1,0 +1,14 @@
+[Unit]
+Description=SysVigilant File Integrity Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=abbaskhan
+WorkingDirectory=/home/abbaskhan/Desktop/SysVigilant
+ExecStart=/home/abbaskhan/Desktop/SysVigilant/venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
