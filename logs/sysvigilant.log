@@ -1650,3 +1650,1237 @@ AssertionError
 2026-03-24 21:00:37,875 [INFO] scanner — Polling scan — checking 0 files
 2026-03-24 21:00:45,121 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
 2026-03-24 21:00:45,709 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:05:54,003 [INFO] main — Starting SysVigilant v1.0.0
+2026-03-25 00:05:54,020 [INFO] main — Author: Abbas Khan
+2026-03-25 00:05:58,434 [INFO] database — Database initialized successfully
+2026-03-25 00:06:02,001 [INFO] tray — System tray started
+2026-03-25 00:06:02,002 [INFO] main — Application window ready
+2026-03-25 00:06:13,230 [INFO] monitor — Watching — /etc
+2026-03-25 00:06:13,238 [INFO] monitor — Watching — /bin
+2026-03-25 00:06:13,238 [INFO] monitor — Watching — /usr/bin
+2026-03-25 00:06:13,239 [INFO] monitor — Watching — /usr/sbin
+2026-03-25 00:06:13,241 [INFO] monitor — Watching — /var/log
+2026-03-25 00:06:13,244 [INFO] monitor — Watching — /home
+2026-03-25 00:06:13,245 [INFO] monitor — Watching — /tmp
+2026-03-25 00:06:13,245 [INFO] monitor — Watching — /root
+2026-03-25 00:06:24,444 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:06:24,451 [INFO] monitor — Monitor started
+2026-03-25 00:06:24,497 [INFO] scanner — Polling scanner started — interval: 60s
+2026-03-25 00:06:24,512 [INFO] tamper — Tamper baseline set — main.py
+2026-03-25 00:06:24,513 [INFO] tamper — Tamper baseline set — config.py
+2026-03-25 00:06:24,514 [INFO] scanner — Polling scan — checking 0 files
+2026-03-25 00:06:24,523 [INFO] tamper — Tamper baseline set — core/monitor.py
+2026-03-25 00:06:24,536 [INFO] tamper — Tamper baseline set — core/baseline.py
+2026-03-25 00:06:24,556 [INFO] tamper — Tamper baseline set — core/hasher.py
+2026-03-25 00:06:24,581 [INFO] tamper — Tamper baseline set — database/db.py
+2026-03-25 00:06:24,618 [INFO] tamper — Tamper baseline set — database/alerts.py
+2026-03-25 00:06:24,632 [INFO] tamper — Tamper baseline set — database/baseline_db.py
+2026-03-25 00:06:24,638 [INFO] tamper — Tamper baseline set — intelligence/severity.py
+2026-03-25 00:06:24,653 [INFO] tamper — Tamper baseline set — intelligence/mitre.py
+2026-03-25 00:06:24,662 [INFO] tamper — Tamper protection started
+2026-03-25 00:06:24,664 [INFO] virustotal — VT queue started
+2026-03-25 00:06:24,667 [INFO] api — REST API started — http://127.0.0.1:5002
+2026-03-25 00:06:24,682 [INFO] app — All engines started
+2026-03-25 00:06:24,698 [INFO] werkzeug — [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5002
+2026-03-25 00:06:24,700 [INFO] werkzeug — [33mPress CTRL+C to quit[0m
+2026-03-25 00:06:28,286 [INFO] app — Navigated to — dashboard
+2026-03-25 00:06:28,303 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:06:28,308 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:06:56,171 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:06:56,183 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/CachedData/07ff9d6178ede9a1bd12ad3399074d726ebe6e43/chrome/js/index-dir/temp-index
+2026-03-25 00:06:57,790 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/CachedData/07ff9d6178ede9a1bd12ad3399074d726ebe6e43/chrome/js/index-dir/temp-index
+2026-03-25 00:06:57,794 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/CachedData/07ff9d6178ede9a1bd12ad3399074d726ebe6e43/chrome/js/index-dir/temp-index
+2026-03-25 00:06:58,856 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/CachedData/07ff9d6178ede9a1bd12ad3399074d726ebe6e43/chrome/js/index-dir/temp-index
+2026-03-25 00:06:58,890 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:00,303 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:00,319 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:02,873 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:02,874 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:07:04,233 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:07:04,239 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:07:05,011 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:07:05,018 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:06,783 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:06,786 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:07,829 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:07,835 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:10,176 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:10,345 [INFO] monitor — CREATED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:11,601 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:07:11,605 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:11,633 [INFO] monitor — Alert stored — HIGH | CREATED | /var/log/sysstat/sar24
+2026-03-25 00:07:11,635 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:13,152 [WARNING] anomaly — Anomaly — 11 changes in 30s
+2026-03-25 00:07:13,152 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:13,175 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:13,181 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:14,208 [WARNING] anomaly — Anomaly — 12 changes in 30s
+2026-03-25 00:07:14,211 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:14,233 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:14,234 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:15,031 [WARNING] anomaly — Anomaly — 13 changes in 30s
+2026-03-25 00:07:15,034 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:15,045 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:15,046 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:16,270 [WARNING] anomaly — Anomaly — 14 changes in 30s
+2026-03-25 00:07:16,271 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:16,282 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:16,286 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:16,916 [WARNING] anomaly — Anomaly — 15 changes in 30s
+2026-03-25 00:07:16,917 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:16,926 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:16,928 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:17,771 [WARNING] anomaly — Anomaly — 16 changes in 30s
+2026-03-25 00:07:17,772 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:17,784 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:17,785 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:18,291 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:07:18,291 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:18,306 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:18,307 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:18,866 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:18,866 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:18,874 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:18,876 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:19,685 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:19,686 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:19,694 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:19,694 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:20,253 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:07:20,255 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:20,273 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:20,274 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:20,883 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:07:20,884 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:20,892 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:20,895 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:21,574 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:07:21,575 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:21,585 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:21,585 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:22,498 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:07:22,503 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:22,511 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:22,512 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:23,424 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:07:23,428 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:23,454 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:23,460 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:24,520 [INFO] scanner — Polling scan — checking 1 files
+2026-03-25 00:07:24,586 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:07:24,588 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:24,599 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:24,599 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sar24
+2026-03-25 00:07:25,234 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:07:25,235 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:25,247 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sar24
+2026-03-25 00:07:25,248 [INFO] monitor — DELETED detected — /var/log/sysstat/sa16
+2026-03-25 00:07:26,376 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:07:26,382 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:26,395 [INFO] monitor — Alert stored — CRITICAL | DELETED | /var/log/sysstat/sa16
+2026-03-25 00:07:26,512 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:27,188 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:07:27,189 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:27,202 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:27,336 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:27,994 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:07:27,996 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:28,030 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:28,257 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:28,875 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:07:28,876 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:28,884 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:29,860 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:30,643 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:07:30,644 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:30,655 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:34,906 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:35,535 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:07:35,539 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:35,556 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:39,980 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:40,407 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:07:40,407 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:40,417 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:43,935 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+2026-03-25 00:07:45,818 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:07:45,820 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:45,841 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+2026-03-25 00:07:45,842 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:47,050 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:07:47,051 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:47,065 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:47,069 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:48,524 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:48,526 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:48,545 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:48,565 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+2026-03-25 00:07:49,267 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:49,268 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:49,279 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.github-authentication/GitHub Authentication.log
+2026-03-25 00:07:49,281 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:49,814 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:49,816 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:50,038 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:50,048 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:51,458 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:51,463 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:51,478 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:51,482 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:07:52,501 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:07:52,501 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:52,519 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:07:52,543 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:53,136 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:53,137 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:53,147 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:53,180 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:53,765 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:53,767 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:53,774 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:53,775 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:54,669 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:54,672 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:54,691 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:54,693 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:55,442 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:07:55,444 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:55,460 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:55,467 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:56,004 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:56,005 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:56,014 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:56,044 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:07:56,633 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:07:56,635 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:07:56,647 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/exthost/vscode.git/Git.log
+2026-03-25 00:08:24,557 [INFO] scanner — Polling scan — checking 1 files
+2026-03-25 00:08:30,592 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/nautilus/tags/meta.db-wal
+2026-03-25 00:08:31,169 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.local/share/nautilus/tags/meta.db-wal
+2026-03-25 00:08:31,175 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/nautilus/tags/meta.db-shm
+2026-03-25 00:08:32,054 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.local/share/nautilus/tags/meta.db-shm
+2026-03-25 00:08:32,055 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/nautilus/tags/meta.db-shm
+2026-03-25 00:08:32,997 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.local/share/nautilus/tags/meta.db-shm
+2026-03-25 00:08:33,068 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.J3UMM3
+2026-03-25 00:08:34,308 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/dconf/user.J3UMM3
+2026-03-25 00:08:34,308 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.J3UMM3
+2026-03-25 00:08:36,806 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/dconf/user.J3UMM3
+2026-03-25 00:08:36,807 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.C0TUM3
+2026-03-25 00:08:38,967 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/dconf/user.C0TUM3
+2026-03-25 00:08:38,967 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.C0TUM3
+2026-03-25 00:08:40,938 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/dconf/user.C0TUM3
+2026-03-25 00:08:43,537 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:08:45,855 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:08:48,566 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:08:50,384 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:09:11,326 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:09:12,226 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:09:16,387 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:09:16,877 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:09:24,574 [INFO] scanner — Polling scan — checking 3 files
+2026-03-25 00:09:27,061 [INFO] monitor — CREATED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:29,053 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:29,053 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:29,892 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:29,893 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:30,912 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:30,913 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:31,783 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:31,786 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:32,499 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:32,500 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:34,179 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:34,180 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:35,314 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:35,316 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:36,087 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:09:36,088 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:36,109 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:36,109 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:36,899 [WARNING] anomaly — Anomaly — 11 changes in 30s
+2026-03-25 00:09:36,900 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:36,947 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:36,948 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:37,586 [WARNING] anomaly — Anomaly — 12 changes in 30s
+2026-03-25 00:09:37,587 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:37,611 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:37,611 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:38,587 [WARNING] anomaly — Anomaly — 13 changes in 30s
+2026-03-25 00:09:38,587 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:38,602 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:38,603 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:39,626 [WARNING] anomaly — Anomaly — 14 changes in 30s
+2026-03-25 00:09:39,629 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:39,716 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:39,716 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:40,901 [WARNING] anomaly — Anomaly — 15 changes in 30s
+2026-03-25 00:09:40,902 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:40,923 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:40,928 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:42,184 [WARNING] anomaly — Anomaly — 16 changes in 30s
+2026-03-25 00:09:42,185 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:42,190 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:42,194 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:43,602 [WARNING] anomaly — Anomaly — 16 changes in 30s
+2026-03-25 00:09:43,610 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:43,644 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:43,655 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:47,670 [WARNING] anomaly — Anomaly — 16 changes in 30s
+2026-03-25 00:09:47,678 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:47,712 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:47,720 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:49,546 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:09:49,549 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:49,562 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:49,564 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:50,576 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:09:50,577 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:50,631 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:50,633 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:52,283 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:09:52,284 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:52,301 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:52,303 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:54,042 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:09:54,044 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:54,054 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:54,060 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:54,864 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:09:54,865 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:54,879 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-27.png
+2026-03-25 00:09:54,881 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.HHDPM3
+2026-03-25 00:09:55,763 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:09:55,764 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:55,771 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.HHDPM3
+2026-03-25 00:09:55,772 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.HHDPM3
+2026-03-25 00:09:56,321 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:09:56,323 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:56,332 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.HHDPM3
+2026-03-25 00:09:56,333 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.CP6OM3
+2026-03-25 00:09:57,148 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:09:57,148 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:57,153 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/state/wireplumber/restore-stream.CP6OM3
+2026-03-25 00:09:57,154 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.CP6OM3
+2026-03-25 00:09:58,190 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:09:58,191 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:58,195 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.CP6OM3
+2026-03-25 00:09:58,198 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:09:59,062 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:09:59,063 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:09:59,078 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:09:59,237 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:10:00,059 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:10:00,060 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:00,079 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:10:00,197 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:10:00,697 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:10:00,700 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:00,724 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:10:00,815 [INFO] monitor — CREATED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:01,472 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:10:01,474 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:01,493 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:01,493 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:02,587 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:10:02,589 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:02,604 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:02,605 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:03,230 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:10:03,231 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:03,240 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:03,240 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:03,741 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:03,741 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:03,760 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:03,764 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:04,377 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:04,377 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:04,390 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:04,390 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:05,371 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:05,374 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:05,385 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:05,387 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:06,432 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:06,434 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:06,460 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:06,464 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:07,006 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:07,007 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:07,022 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:07,023 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:07,752 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:07,755 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:07,773 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:07,774 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:08,482 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:08,483 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:08,502 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:08,503 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:09,144 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:09,146 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:09,160 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:09,161 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:09,783 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:09,784 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:09,794 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:09,798 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:10,400 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:10,401 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:10,415 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:10,418 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:11,502 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:11,504 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:11,525 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:11,525 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:12,109 [WARNING] anomaly — Anomaly — 30 changes in 30s
+2026-03-25 00:10:12,110 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:12,120 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-09-54.png
+2026-03-25 00:10:12,122 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.D7HSM3
+2026-03-25 00:10:12,675 [WARNING] anomaly — Anomaly — 30 changes in 30s
+2026-03-25 00:10:12,675 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:12,687 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.D7HSM3
+2026-03-25 00:10:12,687 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.D7HSM3
+2026-03-25 00:10:13,432 [WARNING] anomaly — Anomaly — 31 changes in 30s
+2026-03-25 00:10:13,432 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:13,438 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.D7HSM3
+2026-03-25 00:10:13,439 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:14,307 [WARNING] anomaly — Anomaly — 31 changes in 30s
+2026-03-25 00:10:14,318 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:14,337 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:14,341 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.7AZXM3
+2026-03-25 00:10:15,091 [WARNING] anomaly — Anomaly — 32 changes in 30s
+2026-03-25 00:10:15,093 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:15,099 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/state/wireplumber/restore-stream.7AZXM3
+2026-03-25 00:10:15,104 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.7AZXM3
+2026-03-25 00:10:15,818 [WARNING] anomaly — Anomaly — 33 changes in 30s
+2026-03-25 00:10:15,819 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:15,912 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.7AZXM3
+2026-03-25 00:10:16,041 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sa25
+2026-03-25 00:10:16,487 [WARNING] anomaly — Anomaly — 34 changes in 30s
+2026-03-25 00:10:16,488 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:16,494 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sa25
+2026-03-25 00:10:16,504 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.PRARM3
+2026-03-25 00:10:17,055 [WARNING] anomaly — Anomaly — 35 changes in 30s
+2026-03-25 00:10:17,056 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:17,067 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.PRARM3
+2026-03-25 00:10:17,068 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.PRARM3
+2026-03-25 00:10:17,808 [WARNING] anomaly — Anomaly — 35 changes in 30s
+2026-03-25 00:10:17,809 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:17,822 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.PRARM3
+2026-03-25 00:10:17,823 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:18,370 [WARNING] anomaly — Anomaly — 36 changes in 30s
+2026-03-25 00:10:18,371 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:18,376 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:18,408 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.5OXNM3
+2026-03-25 00:10:19,103 [WARNING] anomaly — Anomaly — 37 changes in 30s
+2026-03-25 00:10:19,103 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:19,110 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.5OXNM3
+2026-03-25 00:10:19,110 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.5OXNM3
+2026-03-25 00:10:19,632 [WARNING] anomaly — Anomaly — 37 changes in 30s
+2026-03-25 00:10:19,633 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:19,639 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.5OXNM3
+2026-03-25 00:10:19,648 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:20,813 [WARNING] anomaly — Anomaly — 37 changes in 30s
+2026-03-25 00:10:20,816 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:20,840 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:24,593 [INFO] scanner — Polling scan — checking 5 files
+2026-03-25 00:10:30,131 [INFO] monitor — CREATED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:30,958 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:30,959 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:30,986 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:30,989 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:31,742 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:31,744 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:31,767 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:31,768 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:32,362 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:32,363 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:32,368 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:32,369 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:32,962 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:32,963 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:32,995 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:32,996 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:33,645 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:33,647 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:33,657 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:33,659 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:34,479 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:34,483 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:34,492 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:34,498 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:35,010 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:35,010 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:35,019 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:35,019 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:35,806 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:35,808 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:35,827 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:35,828 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:36,860 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:10:36,861 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:36,880 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:36,880 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:37,919 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:37,921 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:37,934 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:37,935 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:38,678 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:38,679 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:38,689 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:38,690 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:39,392 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:39,398 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:39,412 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:39,414 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:40,092 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:40,093 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:40,101 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:40,102 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:41,147 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:10:41,153 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:41,181 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:41,182 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:42,583 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:10:42,583 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:42,599 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:42,600 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:43,763 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:10:43,765 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:43,778 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:43,781 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:44,834 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:10:44,835 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:44,855 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-30.png
+2026-03-25 00:10:44,862 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.YBLTM3
+2026-03-25 00:10:45,902 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:10:45,902 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:45,963 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.YBLTM3
+2026-03-25 00:10:45,974 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.YBLTM3
+2026-03-25 00:10:48,129 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:10:48,146 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:48,196 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.YBLTM3
+2026-03-25 00:10:48,198 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:49,071 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:10:49,072 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:49,088 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:10:49,094 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.H70WM3
+2026-03-25 00:10:50,854 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:10:50,858 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:50,887 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/state/wireplumber/restore-stream.H70WM3
+2026-03-25 00:10:50,894 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.H70WM3
+2026-03-25 00:10:53,927 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:10:53,928 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:53,971 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.H70WM3
+2026-03-25 00:10:55,845 [INFO] monitor — CREATED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:10:58,705 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:10:58,719 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:10:58,819 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:10:58,839 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:00,985 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:11:00,991 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:01,050 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:01,054 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:01,831 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:11:01,832 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:01,867 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:01,870 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:03,351 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:11:03,353 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:03,381 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-10-37.png
+2026-03-25 00:11:03,383 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.J9GRM3
+2026-03-25 00:11:05,096 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:11:05,102 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:05,161 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.J9GRM3
+2026-03-25 00:11:05,162 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.J9GRM3
+2026-03-25 00:11:07,335 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:11:07,340 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:07,358 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.J9GRM3
+2026-03-25 00:11:07,358 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:08,750 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:08,752 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:08,768 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:08,769 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:09,759 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:09,760 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:09,773 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:09,774 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:10,581 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:10,587 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:10,603 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:10,606 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:11,750 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:11,751 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:11,761 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.UUHSM3
+2026-03-25 00:11:12,087 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/eog/accels
+2026-03-25 00:11:12,963 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:12,964 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:12,991 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/eog/accels
+2026-03-25 00:11:12,992 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.1URZM3
+2026-03-25 00:11:14,380 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:14,382 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:14,400 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.1URZM3
+2026-03-25 00:11:14,400 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.1URZM3
+2026-03-25 00:11:15,935 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:11:15,936 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:15,994 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.1URZM3
+2026-03-25 00:11:15,995 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:18,077 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:18,082 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:18,156 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:18,202 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.W08QM3
+2026-03-25 00:11:20,428 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:11:20,429 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:20,460 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.W08QM3
+2026-03-25 00:11:20,460 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.W08QM3
+2026-03-25 00:11:22,765 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:11:22,771 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:22,805 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.W08QM3
+2026-03-25 00:11:22,816 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:24,706 [INFO] scanner — Polling scan — checking 7 files
+2026-03-25 00:11:24,911 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:11:24,912 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:24,940 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:25,274 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.WOTTM3
+2026-03-25 00:11:26,725 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:11:26,729 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:26,747 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.WOTTM3
+2026-03-25 00:11:26,747 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.WOTTM3
+2026-03-25 00:11:28,114 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:11:28,115 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:28,121 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.WOTTM3
+2026-03-25 00:11:28,151 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:28,669 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:11:28,671 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:28,690 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:28,735 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:29,567 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:11:29,569 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:29,582 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:29,582 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:30,622 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:11:30,623 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:30,639 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:30,640 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:31,684 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:11:31,684 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:31,702 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:31,746 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/.org.chromium.Chromium.zkJbpc
+2026-03-25 00:11:32,614 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:11:32,616 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:32,635 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/Code/.org.chromium.Chromium.zkJbpc
+2026-03-25 00:11:32,635 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/.org.chromium.Chromium.zkJbpc
+2026-03-25 00:11:33,521 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:11:33,522 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:33,550 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/.org.chromium.Chromium.zkJbpc
+2026-03-25 00:11:33,635 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:34,226 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:11:34,228 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:34,613 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:34,676 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:35,505 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:11:35,507 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:35,520 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:35,524 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:36,120 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:11:36,123 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:36,137 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:36,144 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:11:36,774 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:36,775 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:36,789 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:11:36,974 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.GDSWM3
+2026-03-25 00:11:37,480 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:37,480 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:37,489 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.GDSWM3
+2026-03-25 00:11:37,490 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.GDSWM3
+2026-03-25 00:11:38,318 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:11:38,319 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:38,335 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.GDSWM3
+2026-03-25 00:11:40,114 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:11:40,573 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:40,574 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:40,585 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:11:40,587 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:11:41,500 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:41,501 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:41,510 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:11:41,535 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.D8WYM3
+2026-03-25 00:11:42,372 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:42,375 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:42,389 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.D8WYM3
+2026-03-25 00:11:42,389 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.D8WYM3
+2026-03-25 00:11:43,373 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:11:43,378 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:43,401 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.D8WYM3
+2026-03-25 00:11:43,402 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:44,205 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:11:44,206 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:44,218 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:44,221 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/eog/accels
+2026-03-25 00:11:44,912 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:11:44,916 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:44,925 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/eog/accels
+2026-03-25 00:11:44,950 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.0Y9WM3
+2026-03-25 00:11:46,573 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:11:46,577 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:46,613 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.0Y9WM3
+2026-03-25 00:11:46,614 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.0Y9WM3
+2026-03-25 00:11:48,087 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:11:48,092 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:48,110 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.0Y9WM3
+2026-03-25 00:11:48,112 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:49,493 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:11:49,497 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:11:49,532 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:11:58,685 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.1QAXM3
+2026-03-25 00:12:00,050 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:12:00,051 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:00,063 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/dconf/user.1QAXM3
+2026-03-25 00:12:00,064 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.1QAXM3
+2026-03-25 00:12:00,875 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:12:00,876 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:00,883 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/dconf/user.1QAXM3
+2026-03-25 00:12:00,884 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.RX9WM3
+2026-03-25 00:12:01,559 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:12:01,559 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:01,567 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/dconf/user.RX9WM3
+2026-03-25 00:12:01,568 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.RX9WM3
+2026-03-25 00:12:02,300 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:12:02,301 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:02,314 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/dconf/user.RX9WM3
+2026-03-25 00:12:03,859 [INFO] monitor — CREATED detected — /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:04,947 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:12:04,948 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:04,967 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:04,968 [INFO] monitor — CREATED detected — /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:06,396 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:12:06,400 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:06,421 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:06,423 [INFO] monitor — DELETED detected — /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:07,527 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:07,527 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:07,538 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:07,541 [INFO] monitor — DELETED detected — /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:08,977 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:08,978 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:08,991 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:08,993 [INFO] monitor — MODIFIED detected — /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:10,349 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:12:10,356 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:10,417 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/flatpak-seccomp-GNS7M3
+2026-03-25 00:12:10,418 [INFO] monitor — MODIFIED detected — /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:11,145 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:12:11,147 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:11,156 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/flatpak-seccomp-2NS7M3
+2026-03-25 00:12:11,162 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:13,181 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:13,182 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:13,199 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:13,212 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:13,887 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:13,887 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:13,892 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:13,894 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:15,127 [WARNING] anomaly — Anomaly — 16 changes in 30s
+2026-03-25 00:12:15,128 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:15,139 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:15,141 [INFO] monitor — MODIFIED detected — /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:16,220 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:16,221 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:16,230 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:16,232 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:16,905 [WARNING] anomaly — Anomaly — 17 changes in 30s
+2026-03-25 00:12:16,907 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:16,917 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:16,918 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:17,735 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:12:17,736 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:17,755 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-BAN7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:17,759 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:18,520 [WARNING] anomaly — Anomaly — 18 changes in 30s
+2026-03-25 00:12:18,521 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:18,527 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:18,528 [INFO] monitor — MODIFIED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:19,116 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:12:19,117 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:19,126 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:19,133 [INFO] monitor — MODIFIED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:20,074 [WARNING] anomaly — Anomaly — 19 changes in 30s
+2026-03-25 00:12:20,078 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:20,089 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:20,091 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:21,506 [WARNING] anomaly — Anomaly — 20 changes in 30s
+2026-03-25 00:12:21,507 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:21,529 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:21,530 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:22,228 [WARNING] anomaly — Anomaly — 21 changes in 30s
+2026-03-25 00:12:22,229 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:22,242 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-1VQ7M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:22,276 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo
+2026-03-25 00:12:22,779 [WARNING] anomaly — Anomaly — 22 changes in 30s
+2026-03-25 00:12:22,780 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:22,811 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo
+2026-03-25 00:12:22,812 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo.OI2ZM3
+2026-03-25 00:12:23,390 [WARNING] anomaly — Anomaly — 23 changes in 30s
+2026-03-25 00:12:23,391 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:23,402 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo.OI2ZM3
+2026-03-25 00:12:23,404 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo.OI2ZM3
+2026-03-25 00:12:23,969 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:12:23,970 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:23,979 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-09-27.png.trashinfo.OI2ZM3
+2026-03-25 00:12:24,058 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo
+2026-03-25 00:12:24,678 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:12:24,681 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:24,700 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo
+2026-03-25 00:12:24,703 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo.OOHWM3
+2026-03-25 00:12:24,771 [INFO] scanner — Polling scan — checking 9 files
+2026-03-25 00:12:25,815 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:25,816 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:25,825 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo.OOHWM3
+2026-03-25 00:12:25,826 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo.OOHWM3
+2026-03-25 00:12:26,431 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:12:26,433 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:26,454 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-30.png.trashinfo.OOHWM3
+2026-03-25 00:12:26,554 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo
+2026-03-25 00:12:27,197 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:27,200 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:27,220 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo
+2026-03-25 00:12:27,221 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo.7CIRM3
+2026-03-25 00:12:27,766 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:12:27,767 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:27,774 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo.7CIRM3
+2026-03-25 00:12:27,775 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo.7CIRM3
+2026-03-25 00:12:28,399 [WARNING] anomaly — Anomaly — 30 changes in 30s
+2026-03-25 00:12:28,400 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:28,407 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/Trash/info/Screenshot from 2026-03-25 00-10-37.png.trashinfo.7CIRM3
+2026-03-25 00:12:28,439 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/eog/accels
+2026-03-25 00:12:29,077 [WARNING] anomaly — Anomaly — 31 changes in 30s
+2026-03-25 00:12:29,078 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:29,086 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/eog/accels
+2026-03-25 00:12:29,089 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.WS3NM3
+2026-03-25 00:12:29,586 [WARNING] anomaly — Anomaly — 32 changes in 30s
+2026-03-25 00:12:29,588 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:29,598 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.WS3NM3
+2026-03-25 00:12:29,598 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.WS3NM3
+2026-03-25 00:12:30,093 [WARNING] anomaly — Anomaly — 32 changes in 30s
+2026-03-25 00:12:30,094 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:30,103 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.WS3NM3
+2026-03-25 00:12:30,105 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:12:30,811 [WARNING] anomaly — Anomaly — 33 changes in 30s
+2026-03-25 00:12:30,812 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:30,821 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:12:42,411 [INFO] monitor — CREATED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:43,027 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:12:43,029 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:43,043 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:43,045 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:43,996 [WARNING] anomaly — Anomaly — 24 changes in 30s
+2026-03-25 00:12:43,998 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:44,075 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:44,078 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:45,099 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:12:45,099 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:45,106 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:45,108 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:45,616 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:12:45,617 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:45,624 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:45,626 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:46,212 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:46,212 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:46,258 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:46,259 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:46,952 [WARNING] anomaly — Anomaly — 25 changes in 30s
+2026-03-25 00:12:46,952 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:46,961 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:46,963 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:47,506 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:47,507 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:47,519 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:47,520 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:48,141 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:48,143 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:48,154 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:48,155 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:48,713 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:48,714 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:48,726 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:48,729 [INFO] monitor — MODIFIED detected — /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:49,249 [WARNING] anomaly — Anomaly — 26 changes in 30s
+2026-03-25 00:12:49,250 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:49,259 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/Pictures/Screenshot from 2026-03-25 00-12-42.png
+2026-03-25 00:12:49,260 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.H67ZM3
+2026-03-25 00:12:49,697 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:12:49,698 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:49,703 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.H67ZM3
+2026-03-25 00:12:49,707 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.H67ZM3
+2026-03-25 00:12:50,368 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:12:50,372 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:50,399 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.H67ZM3
+2026-03-25 00:12:50,401 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:12:51,054 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:51,055 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:51,065 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:12:51,074 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.IKQMM3
+2026-03-25 00:12:51,667 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:51,669 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:51,681 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/state/wireplumber/restore-stream.IKQMM3
+2026-03-25 00:12:51,682 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/state/wireplumber/restore-stream.IKQMM3
+2026-03-25 00:12:52,340 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:52,341 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:52,354 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/state/wireplumber/restore-stream.IKQMM3
+2026-03-25 00:12:52,393 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:52,824 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:52,825 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:52,832 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:52,833 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:53,541 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:53,543 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:53,551 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:53,553 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:54,014 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:54,014 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:54,021 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4QNNM3
+2026-03-25 00:12:54,038 [INFO] monitor — CREATED detected — /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:54,604 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:12:54,606 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:54,616 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:54,617 [INFO] monitor — DELETED detected — /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:55,275 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:12:55,276 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:55,282 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:55,283 [INFO] monitor — MODIFIED detected — /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:56,458 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:56,461 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:56,477 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/flatpak-seccomp-K1Y5M3
+2026-03-25 00:12:56,479 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:57,240 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:57,243 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:57,263 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:57,265 [INFO] monitor — CREATED detected — /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:57,827 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:57,829 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:57,838 [INFO] monitor — Alert stored — HIGH | CREATED | /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:57,839 [INFO] monitor — MODIFIED detected — /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:58,356 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:12:58,357 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:58,367 [INFO] monitor — Alert stored — HIGH | MODIFIED | /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:12:58,368 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:59,418 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:12:59,420 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:12:59,432 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-file-to-thumbnail.png
+2026-03-25 00:12:59,434 [INFO] monitor — DELETED detected — /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:13:00,105 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:13:00,105 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:00,120 [INFO] monitor — Alert stored — HIGH | DELETED | /tmp/gnome-desktop-thumbnailer-T1X5M3/gnome-desktop-thumbnailer.png
+2026-03-25 00:13:00,258 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/eog/accels
+2026-03-25 00:13:00,819 [WARNING] anomaly — Anomaly — 27 changes in 30s
+2026-03-25 00:13:00,823 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:00,869 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/eog/accels
+2026-03-25 00:13:00,870 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/eog/accels
+2026-03-25 00:13:01,345 [WARNING] anomaly — Anomaly — 28 changes in 30s
+2026-03-25 00:13:01,345 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:01,350 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/eog/accels
+2026-03-25 00:13:01,354 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/recently-used.xbel.946ZM3
+2026-03-25 00:13:02,017 [WARNING] anomaly — Anomaly — 29 changes in 30s
+2026-03-25 00:13:02,017 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:02,023 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/recently-used.xbel.946ZM3
+2026-03-25 00:13:02,024 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel.946ZM3
+2026-03-25 00:13:02,743 [WARNING] anomaly — Anomaly — 30 changes in 30s
+2026-03-25 00:13:02,746 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:02,765 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel.946ZM3
+2026-03-25 00:13:02,767 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:13:03,327 [WARNING] anomaly — Anomaly — 31 changes in 30s
+2026-03-25 00:13:03,329 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:03,339 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/recently-used.xbel
+2026-03-25 00:13:10,393 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/gvfs-metadata/home.VV9UM3
+2026-03-25 00:13:10,955 [WARNING] anomaly — Anomaly — 32 changes in 30s
+2026-03-25 00:13:10,960 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:10,967 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/gvfs-metadata/home.VV9UM3
+2026-03-25 00:13:10,967 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gvfs-metadata/home.VV9UM3
+2026-03-25 00:13:11,535 [WARNING] anomaly — Anomaly — 33 changes in 30s
+2026-03-25 00:13:11,536 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:11,546 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/gvfs-metadata/home.VV9UM3
+2026-03-25 00:13:11,547 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/gvfs-metadata/home-887c557b.log.7N8RM3
+2026-03-25 00:13:12,747 [WARNING] anomaly — Anomaly — 34 changes in 30s
+2026-03-25 00:13:12,765 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:12,811 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.local/share/gvfs-metadata/home-887c557b.log.7N8RM3
+2026-03-25 00:13:12,812 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gvfs-metadata/home-887c557b.log.7N8RM3
+2026-03-25 00:13:14,426 [WARNING] anomaly — Anomaly — 33 changes in 30s
+2026-03-25 00:13:14,428 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:14,435 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.local/share/gvfs-metadata/home-887c557b.log.7N8RM3
+2026-03-25 00:13:14,435 [INFO] monitor — DELETED detected — /home/abbaskhan/.local/share/gvfs-metadata/home-7c7faaff.log
+2026-03-25 00:13:15,309 [WARNING] anomaly — Anomaly — 33 changes in 30s
+2026-03-25 00:13:15,311 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:15,325 [INFO] monitor — Alert stored — HIGH | DELETED | /home/abbaskhan/.local/share/gvfs-metadata/home-7c7faaff.log
+2026-03-25 00:13:17,604 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:13:25,248 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:13:28,415 [WARNING] anomaly — Anomaly — 13 changes in 30s
+2026-03-25 00:13:28,418 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:28,441 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:13:28,461 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:13:31,050 [WARNING] anomaly — Anomaly — 11 changes in 30s
+2026-03-25 00:13:31,053 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:13:31,073 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:13:31,137 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:13:34,915 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:13:37,836 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:13:40,002 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:13:56,802 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:14:39,306 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:14:47,983 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:14:48,248 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:14:53,640 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:14:53,640 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:03,224 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:03,414 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:15:08,218 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:15:08,219 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:10,675 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:10,770 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:12,409 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:12,441 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:15:13,905 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:15:13,968 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:15:15,119 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:15:19,422 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:21,295 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:24,410 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:25,050 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:35,346 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:15:45,726 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:15:58,283 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:15:58,301 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:16:06,970 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:16:06,982 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:16:08,292 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:16:08,306 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:16:09,553 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:16:43,350 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:16:43,915 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:16:43,919 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:16:44,413 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:16:49,131 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:17:02,123 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:17:02,555 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:17:02,559 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:17:03,328 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:17:13,462 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/network-shared.log
+2026-03-25 00:17:13,948 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/network-shared.log
+2026-03-25 00:17:13,951 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:14,650 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:14,650 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:15,502 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:15,503 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:16,113 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:16,114 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:16,660 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:16,665 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb
+2026-03-25 00:17:17,300 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb
+2026-03-25 00:17:17,303 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:17,798 [INFO] monitor — Alert stored — MEDIUM | DELETED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:17:49,181 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:17:55,223 [INFO] monitor — CREATED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:17:55,866 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:17:55,867 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:17:56,500 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:17:56,501 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:17:57,073 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.local/share/gnome-shell/.goutputstream-4SONM3
+2026-03-25 00:18:49,274 [INFO] scanner — Polling scan — checking 9 files
+2026-03-25 00:18:54,006 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/tiling-assistant/.goutputstream-EDGPM3
+2026-03-25 00:18:54,782 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/tiling-assistant/.goutputstream-EDGPM3
+2026-03-25 00:18:54,786 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/tiling-assistant/.goutputstream-EDGPM3
+2026-03-25 00:18:55,394 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/tiling-assistant/.goutputstream-EDGPM3
+2026-03-25 00:18:55,397 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.UJXQM3
+2026-03-25 00:18:56,077 [ERROR] pystray._base — Failed to dock icon
+Traceback (most recent call last):
+  File "/home/abbaskhan/Desktop/SysVigilant/venv/lib/python3.12/site-packages/pystray/_xorg.py", line 243, in _on_destroy_notify
+    self._assert_docked()
+  File "/home/abbaskhan/Desktop/SysVigilant/venv/lib/python3.12/site-packages/pystray/_xorg.py", line 395, in _assert_docked
+    assert self._systray_manager
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+2026-03-25 00:18:57,119 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/dconf/user.UJXQM3
+2026-03-25 00:18:57,120 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.UJXQM3
+2026-03-25 00:18:58,264 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/dconf/user.UJXQM3
+2026-03-25 00:18:58,265 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.RMAQM3
+2026-03-25 00:19:01,585 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/dconf/user.RMAQM3
+2026-03-25 00:19:01,588 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.RMAQM3
+2026-03-25 00:19:02,081 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/dconf/user.RMAQM3
+2026-03-25 00:19:02,115 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:02,692 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:02,693 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:03,180 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:03,181 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:19:03,719 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:19:03,720 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:04,123 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:19:04,124 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:19:04,135 [INFO] monitor — Alert stored — HIGH | DELETED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:45,700 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:46,642 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:46,644 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:47,861 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:47,863 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:49,140 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:49,144 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:49,382 [INFO] scanner — Polling scan — checking 9 files
+2026-03-25 00:19:50,005 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:50,007 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:19:51,008 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:19:51,011 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:19:51,749 [INFO] monitor — Alert stored — MEDIUM | DELETED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:20:01,128 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sa25
+2026-03-25 00:20:01,809 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sa25
+2026-03-25 00:20:01,810 [INFO] monitor — MODIFIED detected — /var/log/sysstat/sa25
+2026-03-25 00:20:02,678 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/sysstat/sa25
+2026-03-25 00:20:49,459 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:20:54,448 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:20:54,976 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:21:43,479 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:21:44,139 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:21:44,140 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:21:45,213 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/Cache/Cache_Data/index-dir/temp-index
+2026-03-25 00:21:45,215 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:21:45,879 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:21:49,502 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:21:49,940 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:21:52,195 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:21:52,209 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:21:54,413 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:21:57,936 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:21:59,385 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:22:18,111 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:18,681 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:18,687 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:19,684 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:19,686 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:20,169 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:20,170 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:20,731 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:20,736 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb
+2026-03-25 00:22:21,285 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb
+2026-03-25 00:22:21,286 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:21,766 [INFO] monitor — Alert stored — MEDIUM | DELETED | /home/abbaskhan/.config/Code/User/globalStorage/state.vscdb-journal
+2026-03-25 00:22:25,048 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:22:25,602 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:22:36,987 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:22:37,764 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:22:38,703 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.PL1WM3
+2026-03-25 00:22:40,274 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/dconf/user.PL1WM3
+2026-03-25 00:22:40,276 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.PL1WM3
+2026-03-25 00:22:42,374 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:22:42,375 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:42,390 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/dconf/user.PL1WM3
+2026-03-25 00:22:42,391 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/dconf/user.54NWM3
+2026-03-25 00:22:43,798 [WARNING] anomaly — Anomaly — 11 changes in 30s
+2026-03-25 00:22:43,809 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:43,819 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/dconf/user.54NWM3
+2026-03-25 00:22:43,821 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/dconf/user.54NWM3
+2026-03-25 00:22:45,850 [WARNING] anomaly — Anomaly — 12 changes in 30s
+2026-03-25 00:22:45,853 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:49,532 [INFO] scanner — Polling scan — checking 9 files
+2026-03-25 00:22:49,621 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/dconf/user.54NWM3
+2026-03-25 00:22:49,819 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:51,369 [INFO] monitor — Alert stored — MEDIUM | CREATED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:51,375 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:52,536 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:52,539 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:22:53,752 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:22:53,753 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:54,846 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:22:54,849 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:54,924 [INFO] monitor — Alert stored — HIGH | DELETED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:54,925 [INFO] monitor — CREATED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:55,933 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:22:55,935 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:55,944 [INFO] monitor — Alert stored — HIGH | CREATED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:55,947 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:57,362 [WARNING] anomaly — Anomaly — 11 changes in 30s
+2026-03-25 00:22:57,373 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:57,422 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:57,422 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:22:58,771 [WARNING] anomaly — Anomaly — 12 changes in 30s
+2026-03-25 00:22:58,775 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:22:58,794 [INFO] monitor — Alert stored — HIGH | MODIFIED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb
+2026-03-25 00:22:58,796 [INFO] monitor — DELETED detected — /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:22:59,960 [WARNING] anomaly — Anomaly — 13 changes in 30s
+2026-03-25 00:22:59,986 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:23:00,096 [INFO] monitor — Alert stored — HIGH | DELETED | /home/abbaskhan/.config/Code/User/workspaceStorage/2f4c20a087fc4142165e394f67f64b87/state.vscdb-journal
+2026-03-25 00:23:09,501 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:23:10,743 [WARNING] anomaly — Anomaly — 12 changes in 30s
+2026-03-25 00:23:10,745 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:23:10,773 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:23:14,510 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:23:15,876 [WARNING] anomaly — Anomaly — 10 changes in 30s
+2026-03-25 00:23:15,877 [WARNING] monitor — Anomaly detected — mass file changes in short window
+2026-03-25 00:23:15,888 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:23:50,151 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:24:04,094 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:24:04,833 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:24:26,626 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:24:28,076 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:24:31,678 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:24:32,969 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:24:50,171 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:25:00,516 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:02,885 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:02,977 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:25:04,848 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:25:04,862 [INFO] monitor — MODIFIED detected — /var/log/auth.log
+2026-03-25 00:25:06,260 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/auth.log
+2026-03-25 00:25:06,263 [INFO] monitor — MODIFIED detected — /home/abbaskhan/pysiem/alerts.json
+2026-03-25 00:25:08,077 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/pysiem/alerts.json
+2026-03-25 00:25:08,095 [INFO] monitor — MODIFIED detected — /home/abbaskhan/pysiem/alerts.json
+2026-03-25 00:25:09,171 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/pysiem/alerts.json
+2026-03-25 00:25:09,208 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:10,484 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:10,658 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:11,472 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:15,662 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:16,163 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:27,624 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:29,291 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:32,517 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:34,311 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:37,539 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:38,971 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:42,634 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:44,785 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:48,567 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:50,254 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:25:52,233 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:25:55,074 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:25:57,997 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:10,239 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:26:13,263 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:13,320 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:26:16,722 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:16,832 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:26:19,269 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:20,245 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:26:22,726 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:26:22,741 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:26:26,551 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:31,022 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/renderer.log
+2026-03-25 00:26:37,446 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/renderer.log
+2026-03-25 00:26:37,516 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:26:40,609 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/main.log
+2026-03-25 00:26:43,188 [INFO] monitor — MODIFIED detected — /home/abbaskhan/.config/Code/logs/20260324T234552/window1/renderer.log
+2026-03-25 00:26:45,642 [INFO] monitor — Alert stored — MEDIUM | MODIFIED | /home/abbaskhan/.config/Code/logs/20260324T234552/window1/renderer.log
+2026-03-25 00:26:50,544 [INFO] scanner — Polling scan — checking 8 files
+2026-03-25 00:26:50,965 [INFO] monitor — MODIFIED detected — /var/log/kern.log
+2026-03-25 00:26:53,348 [INFO] monitor — Alert stored — HIGH | MODIFIED | /var/log/kern.log
+2026-03-25 00:26:57,395 [INFO] monitor — Monitor stopped
+2026-03-25 00:26:57,406 [INFO] scanner — Polling scanner stopped
+2026-03-25 00:26:57,416 [INFO] tamper — Tamper protection stopped
+2026-03-25 00:26:57,416 [INFO] virustotal — VT queue stopped
+2026-03-25 00:26:57,417 [INFO] app — All engines stopped
+2026-03-25 00:26:57,424 [INFO] scanner — Polling scanner stopped
+2026-03-25 00:26:57,428 [INFO] tamper — Tamper protection stopped
+2026-03-25 00:26:57,435 [INFO] virustotal — VT queue stopped
+2026-03-25 00:26:57,435 [INFO] app — All engines stopped
+2026-03-25 00:26:57,436 [INFO] main — SysVigilant exited cleanly
