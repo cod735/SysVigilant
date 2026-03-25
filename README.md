@@ -6,6 +6,9 @@ SysVigilant watches your file system 24/7, detects unauthorized
 changes using SHA-256 hashing, and alerts security teams through
 a professional desktop GUI with MITRE ATT&CK intelligence.
 
+## 📊 Dashboard Preview
+
+![SysVigilant Dashboard](screenshots/dashboard.png)
 ---
 
 ## Features
